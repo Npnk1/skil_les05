@@ -1,3 +1,4 @@
+ 
 # Werken met Git en Github
 
 ![Git logo](https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png)
@@ -21,3 +22,6 @@ Meer info: [Markdown tutorial](https://www.markdowntutorial.com/nl/)
 
 
  Gemaakt door Nikita Pasenkov
+
+
+
